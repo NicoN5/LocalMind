@@ -23,7 +23,6 @@
   <a href="https://github.com/Swarneil1905/LocalMind/stargazers"><img src="https://img.shields.io/github/stars/Swarneil1905/LocalMind?style=flat&amp;color=3d6959" alt="GitHub stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3d6959" alt="MIT license"></a>
   <a href="https://github.com/Swarneil1905/LocalMind/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img src="https://img.shields.io/github/issues/Swarneil1905/LocalMind/good%20first%20issue?color=3d6959&amp;label=good%20first%20issues" alt="Open good first issues"></a>
-  <a href="https://hub.xerj.org/contributors/Swarneil1905"><img src="https://hub.xerj.org/contributors/Swarneil1905/badge.svg" alt="XERJ Corpus Hub contributor"></a>
 </p>
 
 <p align="center">
@@ -181,8 +180,6 @@ The [user guide](docs/USER_GUIDE.md#troubleshooting) covers startup failures, sl
 **[Report a bug](https://github.com/Swarneil1905/LocalMind/issues/new/choose)** with the app version, OS, model, reproduction steps and relevant errors. For a bad answer, include the smallest conversation that reproduces it. Remove private content and credentials; report vulnerabilities through [SECURITY.md](SECURITY.md).
 
 ## People and license
-
-LocalMind's [chat diagnostics and model readiness work](https://github.com/Swarneil1905/LocalMind/commit/ed800461e34287d3d043daf43706b538ab28e23b) was selected for the **[XERJ Corpus Hub](https://hub.xerj.org/contributors/Swarneil1905)**. Its [reference corpus](https://hub.xerj.org/corpus/swarneil1905--localmind) indexes the repository at that pinned commit, with attribution to Swarneil Pradhan and LocalMind.
 
 Thanks to everyone who reports a bug, tests a build, improves the docs or contributes code. See the [contributors](https://github.com/Swarneil1905/LocalMind/graphs/contributors) and [merged PRs](https://github.com/Swarneil1905/LocalMind/pulls?q=is%3Apr%20is%3Amerged) for the people and changes behind LocalMind.
 
